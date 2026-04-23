@@ -5,6 +5,12 @@ This project uses a JSON file for data storage and supports multiple task operat
 
 ---
 
+## 🔗 Project Repository
+
+👉 https://github.com/Earltzy/Task-Tracker-CLI
+
+---
+
 ## 🚀 Features
 
 * ➕ Add tasks
