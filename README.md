@@ -5,9 +5,10 @@ This project uses a JSON file for data storage and supports multiple task operat
 
 ---
 
-## 🔗 Project Repository
+## 🔗 Project Source
 
-👉 https://github.com/Earltzy/Task-Tracker-CLI
+This project is based on the roadmap.sh challenge:
+👉 https://roadmap.sh/projects/task-tracker
 
 ---
 
@@ -40,7 +41,7 @@ This project uses a JSON file for data storage and supports multiple task operat
 2. Open terminal in the project folder
 3. Run commands using:
 
-```bash
+```bash id="run123"
 python task_cli.py <command>
 ```
 
@@ -50,7 +51,7 @@ python task_cli.py <command>
 
 ### ➕ Add a task
 
-```bash
+```bash id="add123"
 python task_cli.py add "Buy groceries"
 ```
 
@@ -58,7 +59,7 @@ python task_cli.py add "Buy groceries"
 
 ### 📋 List all tasks
 
-```bash
+```bash id="list123"
 python task_cli.py list
 ```
 
@@ -66,7 +67,7 @@ python task_cli.py list
 
 ### 📊 List tasks by status
 
-```bash
+```bash id="filter123"
 python task_cli.py list done
 python task_cli.py list todo
 python task_cli.py list in-progress
@@ -76,7 +77,7 @@ python task_cli.py list in-progress
 
 ### ✏️ Update a task
 
-```bash
+```bash id="update123"
 python task_cli.py update 1 "Buy groceries and cook dinner"
 ```
 
@@ -84,7 +85,7 @@ python task_cli.py update 1 "Buy groceries and cook dinner"
 
 ### ❌ Delete a task
 
-```bash
+```bash id="delete123"
 python task_cli.py delete 1
 ```
 
@@ -92,7 +93,7 @@ python task_cli.py delete 1
 
 ### 🔄 Mark task as in progress
 
-```bash
+```bash id="progress123"
 python task_cli.py mark-in-progress 1
 ```
 
@@ -100,7 +101,7 @@ python task_cli.py mark-in-progress 1
 
 ### ✅ Mark task as done
 
-```bash
+```bash id="done123"
 python task_cli.py mark-done 1
 ```
 
@@ -120,7 +121,7 @@ This file is automatically created when the program runs.
 
 ## 📌 Task Structure
 
-```json
+```json id="json123"
 {
   "id": 1,
   "description": "Buy groceries",
